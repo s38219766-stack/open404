@@ -1,0 +1,13 @@
+{
+  "appId": "com.open404.studio",
+  "appName": "OPEN-404",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "webContentsDebuggingEnabled": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
